@@ -1,0 +1,24 @@
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+html { scroll-behavior: auto; }
+body { margin: 0; background: #fff; color: #171717; font-family: Arial, Helvetica, sans-serif; }
+main { width: 100%; }
+.page { position: relative; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; background: #fff; }
+.page-image { display: block; width: 100%; height: 100%; object-fit: contain; }
+.overlay { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.overlay a { pointer-events: auto; cursor: pointer; }
+.overlay a:focus-visible { outline: none; }
+.overlay a:focus-visible rect.hit { stroke: #3210bb; stroke-width: 3; fill: rgba(255,255,255,.1); }
+.media { position: absolute; overflow: hidden; }
+.media video, .media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.media video { background: #000; }
+.media-trigger { position: absolute; inset: 0; width: 100%; border: 0; padding: 0; background: transparent; cursor: pointer; }
+.media-trigger::after { content: '▶'; display: grid; place-items: center; position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%); width: min(4vw, 54px); aspect-ratio: 1; border-radius: 50%; background: rgba(0,0,0,.7); color: #fff; font-size: min(1.6vw, 22px); opacity: 0; transition: opacity .15s ease; }
+.media-trigger:hover::after, .media-trigger:focus-visible::after { opacity: 1; }
+.media-trigger:focus-visible { outline: 3px solid #3210bb; outline-offset: -3px; }
+.text-trigger { position: absolute; display: block; padding: 0; border: 0; background: transparent; cursor: pointer; }
+.text-trigger:focus-visible { outline: 3px solid #3210bb; outline-offset: 1px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+.site-footer { min-height: 80px; display: flex; align-items: center; justify-content: center; background: #fff; }
+.site-footer a { color: #2c10a8; font: 16px Arial, Helvetica, sans-serif; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .media-trigger::after { transition: none; } }
