@@ -67,6 +67,7 @@ parts = ['<!doctype html><html lang="en"><head><meta charset="utf-8">',
          '<meta name="viewport" content="width=device-width, initial-scale=1">',
          '<meta name="description" content="Hanlu Zuo — selected works in UX Research & Design">',
          '<title>Hanlu Zuo — Portfolio</title>',
+         '<link rel="icon" href="data:,">',
          '<link rel="stylesheet" href="styles.css">',
          '<link rel="preload" as="image" href="assets/pages/01.png">',
          '</head><body><main id="portfolio">']
