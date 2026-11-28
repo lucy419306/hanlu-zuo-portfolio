@@ -32,6 +32,10 @@ P3 的 9 个透明热区分别指向 P4、P7、P11、P14、P15、P17、P18、P21
 
 22 页均有从 PDF 提取的视觉隐藏文字。目录、外链、视频按钮、P14 的 “Watch the Film” 文字以及 PDF 下载入口均有可访问名称。页面图片懒加载（首屏除外），视频仅在激活时请求。
 
+## GitHub Pages 线上资源
+
+公开网址：`https://lucy419306.github.io/hanlu-zuo-portfolio/`。2026-11-28 检查主页及 30 个资源，全部返回 HTTP 200，其中包含 22 张 PNG、两段 MP4、GIF、PDF、两张视频海报、CSS 和 JavaScript。对 `trailer.mp4` 的 GET Range 请求返回 HTTP 206，支持浏览器分段加载和拖动进度。
+
 ## 未完成的环境检查
 
-Chrome 和 macOS Safari 的本地浏览器预览已检查。美国网络出口、网易云音乐在美国地区的可播放性及 GitHub Pages 公开部署后的资源请求尚未验证。
+Chrome 和 macOS Safari 的本地浏览器预览已检查。美国网络出口、网易云音乐在美国地区的可播放性及真实手机双指缩放尚未验证。

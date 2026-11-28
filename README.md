@@ -2,6 +2,8 @@
 
 Static, 22-page conversion of `Portfolio (12).pdf`. The PDF is the visual source of truth. Each page is a 2560 × 1440 PNG rendered directly from the 1440 × 810 point PDF, with SVG links and media positioned in PDF coordinates. The site has no build step or backend.
 
+Live site: https://lucy419306.github.io/hanlu-zuo-portfolio/
+
 ## Preview locally
 
 From this folder, run:
@@ -18,7 +20,7 @@ Open `http://localhost:8765/`.
 2. In the repository's **Settings → Pages**, choose **Deploy from a branch**, select the published branch, and select **/(root)**.
 3. Wait for GitHub Pages to provide the public URL, then check that the PDF, videos, GIF, directory links, and external links load there.
 
-The site is approximately 108 MiB, and no individual file exceeds GitHub's 100 MiB regular Git object limit. GitHub Pages lists a 1 GB maximum published site size. [Pages source setup](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site), [Pages limits](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits), [repository file limits](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github).
+The site is approximately 108 MiB, and no individual file exceeds GitHub's 100 MiB regular Git object limit. GitHub Pages lists a 1 GB maximum published site size. The live URL and all 30 checked assets returned HTTP 200 on 2026-11-28. [Pages source setup](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site), [Pages limits](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits), [repository file limits](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github).
 
 ## Structure
 
