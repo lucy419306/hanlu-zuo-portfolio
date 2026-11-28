@@ -1,6 +1,6 @@
 # Hanlu Zuo portfolio website
 
-Static, 22-page conversion of `Portfolio (12).pdf`. The PDF is the visual source of truth. Each page is a 2560 × 1440 PNG rendered directly from the 1440 × 810 point PDF, with SVG links and media positioned in PDF coordinates. The site has no build step or backend.
+Static, 22-page conversion using `Portfolio (14).pdf` as the current visual source. Each page is a 2560 × 1440 PNG rendered directly from the 1440 × 810 point PDF, with SVG links and media positioned in PDF coordinates. The site has no build step or backend.
 
 Live site: https://lucy419306.github.io/hanlu-zuo-portfolio/
 
