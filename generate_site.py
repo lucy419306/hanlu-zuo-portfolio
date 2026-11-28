@@ -58,7 +58,7 @@ overlays[21] += [
 ]
 
 media = {
-  11: '<div class="media" style="left:89.403%;top:64.617%;width:8.542%;height:26.852%;"><img src="assets/media/original/dense_cap_deeper_occipital_remove_free_compress_v2_8.gif" loading="lazy" alt="Scalp localization headgear animation"/></div>',
+  11: '<div class="media gif-frame" style="left:89.403%;top:64.617%;width:8.542%;height:26.852%;"><img src="assets/media/original/dense_cap_deeper_occipital_remove_free_compress_v2_8.gif" loading="lazy" alt="Scalp localization headgear animation"/></div>',
   14: '<div class="media" data-video="assets/media/original/8b7d915e77105b7769e5f51030fbdfbc.mp4" data-poster="assets/media/posters/film.png" data-label="播放 Creative Technical Communication 科幻电影" style="left:1.910%;top:31.185%;width:36.097%;height:36.111%;"><button class="media-trigger" type="button" aria-label="播放 Creative Technical Communication 科幻电影"></button></div><button class="text-trigger" data-play-target="#page-14 .media-trigger" style="left:12.75%;top:67.20%;width:11.60%;height:3.20%;" type="button" aria-label="Watch the Film：播放科幻电影"></button>',
   17: '<div class="media" data-video="assets/media/original/trailer.mp4" data-poster="assets/media/posters/game.png" data-label="播放 How Did I Die? 游戏宣传视频" style="left:7.021%;top:15.877%;width:37.604%;height:37.593%;"><button class="media-trigger" type="button" aria-label="播放 How Did I Die? 游戏宣传视频"></button></div>',
 }
