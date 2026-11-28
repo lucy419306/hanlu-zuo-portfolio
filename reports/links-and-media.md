@@ -1,6 +1,6 @@
 # 超链接和媒体播放测试报告
 
-检查日期：2026-11-28。按新版 `Portfolio (14).pdf` 更新并在本地 HTTP 预览检查；网站路径均为相对路径。
+检查日期：2026-11-28。P7 按单页 `Portfolio (15).pdf` 更新，其余页面保持原版；网站路径均为相对路径。
 
 ## 目录跳转
 
@@ -16,7 +16,7 @@ P3 的 9 个透明热区分别指向 P4、P7、P11、P14、P15、P17、P18、P21
 | 21 | Listen to the Song（When the Rain Stops, Let’s Play Volleyball） | `https://163cn.tv/blJYc51X` | HTTP 200，重定向到网易云音乐 |
 | 21 | Listen to the Song（i Do） | `https://163cn.tv/blJXRsLv` | HTTP 200，重定向到网易云音乐 |
 
-所有外链均设为新标签页打开，使用 `noopener noreferrer`。P7、P17、P21 的旧网址及下划线已在新 PDF 底图中移除，透明热区直接覆盖新文字。P21 PDF 内第一条链接附带 `?utm_source=chatgpt.com`，网页按用户给定的干净 URL 链接。
+所有外链均设为新标签页打开，使用 `noopener noreferrer`。P7 的透明热区随新版“Experience the Project”文字下移；P17、P21 保持原坐标。P21 PDF 内第一条链接附带 `?utm_source=chatgpt.com`，网页按用户给定的干净 URL 链接。
 
 ## 动态媒体
 

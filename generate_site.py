@@ -31,7 +31,7 @@ for x,y,w,h,target,label in contents:
     overlays[3].append(hit(x,y,w,h,f'#page-{target:02d}',f'跳转到第 {target} 页：{label}'))
 
 overlays[7] += [
-    external(570,708,274,38,'https://lucy419306.github.io/art/','Experience the Project：Human Autonomy Restoration Center'),
+    external(570,715,274,31,'https://lucy419306.github.io/art/','Experience the Project：Human Autonomy Restoration Center'),
 ]
 overlays[17] += [
     external(12,385,76,104,'https://lucy419306.github.io/how-did-i-die/','Play the Game：How Did I Die?'),
